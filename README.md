@@ -297,19 +297,25 @@ The application follows a frontend-backend-database architecture.
 Screenshots of the actual application will be added here to demonstrate its major functionalities.
 
 Suggested screenshots\:ye&#x20;
+1.inventory dashboard <img width="1600" height="780" alt="image (11)" src="https://github.com/user-attachments/assets/64c0cdbc-ce8e-49ea-a5b8-42dec8ddc4e3" />
 
-1. Dashboard
-2. Super Admin Dashboard
-3. Admin Dashboard
-4. New Service Call Registration
-5. ASC Mapping
-6. Appointment Management
-7. Engineer Dashboard
-8. Job Card
-9. Customer Location
-10. Engineer Location Tracking
-11. Inventory Management
-12. User and Role Management
+2. Super Admin Dashboard<img width="1600" height="780" alt="image (11)" src="https://github.com/user-attachments/assets/0c9071df-2dba-4957-9c60-31b802384126" />
+
+3. Admin Dashboard<img width="1600" height="788" alt="image (13)" src="https://github.com/user-attachments/assets/2635fec4-c7cf-49a6-9810-26996c9b4e4a" />
+
+4. New Service Call Registration<img width="1600" height="771" alt="image (8)" src="https://github.com/user-attachments/assets/b286e1a9-ed5a-4870-a674-1e2feac28ee5" />
+
+5. Engineer Dashboard<img width="1600" height="750" alt="image (21)" src="https://github.com/user-attachments/assets/7577752f-cb8c-443b-8d0e-7d07a8ea96c9" />
+
+6. Appointment Management<img width="1600" height="900" alt="image (19)" src="https://github.com/user-attachments/assets/df94b7aa-b808-434c-a981-62b06a189a02" />
+
+<img width="1600" height="795" alt="image (18)" src="https://github.com/user-attachments/assets/b143c4e8-2c8e-4d77-b98d-67b73ebb29ae" />
+<img width="1600" height="900" alt="image (17)" src="https://github.com/user-attachments/assets/95f2ce42-8874-4e00-a2d5-90aca21adcec" />
+<img width="1600" height="900" alt="image (15)" src="https://github.com/user-attachments/assets/fd8b2d34-41bb-4b15-9253-29a9ae0ee952" />
+<img width="1600" height="900" alt="image (14)" src="https://github.com/user-attachments/assets/060dea46-e04f-44c1-84c0-74347f33e210" />
+<img width="1600" height="761" alt="image (12)" src="https://github.com/user-attachments/assets/95f6a209-439c-4179-9a06-a97d396a3ebe" />
+<img width="1600" height="775" alt="image (9)" src="https://github.com/user-attachments/assets/7c5c8c7c-c25b-49ee-b81b-27c9b4e1119f" />
+
 
 ---
 
